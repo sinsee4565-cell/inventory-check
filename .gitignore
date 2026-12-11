@@ -1,0 +1,11 @@
+# 업무 데이터 (저장소에 올리지 않음)
+물류관리.xlsx
+받은파일/
+출력/
+
+# Python
+__pycache__/
+*.pyc
+
+# Claude Code 개인 설정
+.claude/settings.local.json
